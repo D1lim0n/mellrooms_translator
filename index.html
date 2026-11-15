@@ -634,7 +634,7 @@ function doConvert() {
   convertBtn.disabled = true;
   AudioSys.unlock();       // первое взаимодействие — включаем звук
   AudioSys.engage(2600);   // гул и треск громче на время ритуала
-  const willScare = Math.random() < 0.05; // ШАНС СКРИМЕРА: 0.01 = 1 к 100, 0.1 = 1 к 10
+  const willScare = Math.random() < 0.5; // ШАНС СКРИМЕРА: 0.01 = 1 к 100, 0.1 = 1 к 10
   document.body.classList.add('sky-on');
   // окно теряет память 2.2 сек, потом показывает результат
   memoryLoss(convert(text, stage), 2200, text, willScare);
